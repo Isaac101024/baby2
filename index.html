@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Invitación Baby Shower</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom right, #ffe6f0, #fff0f5);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      padding: 50px;
+      color: #d63384;
+    }
+
+    .baby {
+      font-size: 5em;
+      cursor: pointer;
+      animation: bounce 1.5s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .card {
+      display: none;
+      margin-top: 30px;
+      background-color: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 0 15px #f8c8dc;
+      position: relative;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .decor {
+      position: absolute;
+      font-size: 2em;
+    }
+
+    .bottle1 { top: -20px; left: -20px; }
+    .bottle2 { top: -20px; right: -20px; }
+    .teddy1 { bottom: -20px; left: -20px; }
+    .teddy2 { bottom: -20px; right: -20px; }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.8em;
+    }
+
+    .card p {
+      font-size: 1.2em;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="baby" onclick="showCard()">🤰🏻</div>
+  <p>Haz clic en la bebé para abrir la invitación</p>
+
+  <div class="card" id="invitationCard">
+    <div class="decor bottle1">🍼</div>
+    <div class="decor bottle2">🍼</div>
+    <div class="decor teddy1">🧸</div>
+    <div class="decor teddy2">🧸</div>
+    <h2>¡Estás invitado al Baby Shower!</h2>
+    <p><strong>Papás:</strong> Valeria & Daniel</p>
+    <p><strong>Fecha:</strong> Sábado 18 de octubre</p>
+    <p><strong>Hora:</strong> 4:00 PM</p>
+    <p><strong>Lugar:</strong> Jardín Los Encinos, San Luis Potosí</p>
+    <p>¡Ven a celebrar la llegada de nuestra princesita!</p>
+  </div>
+
+  <script>
+    function showCard() {
+      document.getElementById("invitationCard").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
